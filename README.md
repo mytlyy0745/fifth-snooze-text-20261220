@@ -12,3 +12,6 @@ python3 main.py
 
 It writes the entry to `/output/entry.txt`, falling back to `./entry.txt`
 when `/output` is not writable. Standard library only.
+
+The clock keeps it deadpan: a lost fight with the blanket, a cold floor
+that never got a vote, and a toothbrush still bone-dry.
