@@ -3,7 +3,7 @@
 from pathlib import Path
 
 ENTRY_TEXT = (
-    "Fifth snooze. I'll tell your 9 a.m. meeting the blanket won, "
+    "Fifth snooze, 8:47. I'll tell your 9 a.m. meeting the blanket won, "
     "the cold floor abstained, and your toothbrush is still bone-dry."
 )
 
